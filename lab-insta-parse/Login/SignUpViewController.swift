@@ -35,13 +35,19 @@ class SignUpViewController: UIViewController {
             return
         }
 
+        
         // TODO: Pt 1 - Parse user sign up
         var newUser = User()
         newUser.username = username
         newUser.email = email
         newUser.password = password
-
+        
+        var acl = ParseACL()
+        acl.publicRead = true
+        acl.publicWrite = false
+        newUser.ACL = acl
         newUser.signup { [weak self] result in
+            
 
             switch result {
             case .success(let user):
