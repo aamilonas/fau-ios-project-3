@@ -40,6 +40,11 @@ class SignUpViewController: UIViewController {
         newUser.username = username
         newUser.email = email
         newUser.password = password
+        
+        var acl = ParseACL()
+        acl.publicRead = true
+        acl.publicWrite = false
+        newUser.ACL = acl
 
         newUser.signup { [weak self] result in
 
