@@ -2,9 +2,7 @@
 
 Submitted by: Angelo Milonas
 
-**Name of your app** is an app that introduces ... [TODO] 
-
-Time spent: 20
+Time spent: 20 hrs + (Too long.)
 
 ## Required Features
 
