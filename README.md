@@ -2,7 +2,7 @@
 
 Submitted by: Angelo Milonas
 
-Time spent: 20 hrs + (Too long.)
+Time spent: I don't know.. (Too long.)
 
 ## Required Features
 
@@ -19,13 +19,9 @@ The following **optional** features are implemented:
 
 - [ ] User receive notifcation when it is time to post
 
-The following **additional** features are implemented:
-
-- [ ] List anything else that you can get done to improve the app functionality!
-
 ## Video Walkthrough
 
-Here is a reminder on how to embed Loom videos on GitHub. Feel free to remove this reminder once you upload your README. 
+<img src="Project3-bereal.GIF" width="400" alt="Project 3 Demo">
 
 
 ## Notes
