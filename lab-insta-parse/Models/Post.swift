@@ -25,4 +25,8 @@ struct Post: ParseObject {
     var caption: String?
     var user: User?
     var imageFile: ParseFile?
+    
+    var takenAt: Date?                // when the photo was taken
+    var location: ParseGeoPoint?      // raw lat/lng
+    var placeName: String?
 }

@@ -8,6 +8,7 @@
 import UIKit
 import PhotosUI
 import ParseSwift
+import CoreLocation
 
 class PostViewController: UIViewController {
 

@@ -114,4 +114,16 @@ extension FeedViewController: UITableViewDataSource {
     }
 }
 
-extension FeedViewController: UITableViewDelegate { }
+extension FeedViewController: UITableViewDelegate {
+    func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        performSegue(withIdentifier: "ShowPostDetail", sender: posts[indexPath.row])
+    }
+
+    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
+        if segue.identifier == "ShowPostDetail",
+           let vc = segue.destination as? PostDetailViewController,
+           let post = sender as? Post {
+            vc.post = post
+        }
+    }
+}
